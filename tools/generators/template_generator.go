@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-financial-intelligence/internal/mcp/generators"
+	"github.com/vertikon/mcp-financial-intelligence/pkg/logger"
 	"go.uber.org/zap"
 )
 
